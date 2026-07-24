@@ -1,0 +1,6 @@
+.git
+__pycache__
+*.pyc
+*.jsonl
+*.pdf
+.DS_Store
